@@ -1,0 +1,9 @@
+services:
+ cdev:
+    image:  gcc:latest
+    container_name: c-dev
+    working_dir: /workspace
+    command: tail -f /dev/null
+    volumes: 
+      - /Users/sawabeyuunatsu/C-practice:/workspace
+    restart: unless-stopped
